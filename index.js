@@ -3,7 +3,7 @@ const mineflayer = require('mineflayer');
 const bot = mineflayer.createBot({
   host: 'KingNetworktk.aternos.me',
   port: 23990,
-  username: 'AFKBot123',
+  username: 'Welcome',
   auth: 'offline'
 });
 
@@ -13,6 +13,14 @@ bot.on('login', () => {
 
 bot.on('spawn', () => {
   console.log('¡Bot conectado!');
+
+  setInterval(() => {
+    bot.setControlState('jump', true);
+
+    setTimeout(() => {
+      bot.setControlState('jump', false);
+    }, 500);
+  }, 15000); // Salta cada 60 segundos
 });
 
 bot.on('end', () => {
