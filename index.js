@@ -14,13 +14,19 @@ bot.on('login', () => {
 bot.on('spawn', () => {
   console.log('¡Bot conectado!');
 
+  // Espera 3 segundos y se registra en AuthMe
+  setTimeout(() => {
+    bot.chat('/register afkbot123 afkbot123');
+  }, 3000);
+
+  // Salta cada 5 segundos
   setInterval(() => {
     bot.setControlState('jump', true);
 
     setTimeout(() => {
       bot.setControlState('jump', false);
     }, 500);
-  }, 5000); // Salta cada 5 segundos
+  }, 5000);
 });
 
 bot.on('end', () => {
@@ -31,5 +37,9 @@ bot.on('end', () => {
 });
 
 bot.on('error', (err) => {
-  console.log(err.message);
+  console.log('ERROR:', err);
+});
+
+bot.on('kicked', (reason) => {
+  console.log('KICKED:', reason);
 });
