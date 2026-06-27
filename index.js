@@ -20,14 +20,14 @@ bot.on('spawn', () => {
     setTimeout(() => {
       bot.setControlState('jump', false);
     }, 500);
-  }, 15000); // Salta cada 60 segundos
+  }, 5000); // Salta cada 5 segundos
 });
 
 bot.on('end', () => {
-  console.log('Desconectado. Reintentando en 5 segundos...');
+  console.log('Desconectado. Reintentando en 3 segundos...');
   setTimeout(() => {
     process.exit(1);
-  }, 5000);
+  }, 3000);
 });
 
 bot.on('error', (err) => {
