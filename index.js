@@ -16,7 +16,7 @@ bot.on('spawn', () => {
 
   // Espera 3 segundos y se registra en AuthMe
   setTimeout(() => {
-    bot.chat('/register afkbot123 afkbot123');
+    bot.chat('/login afkbot123');
   }, 3000);
 
   // Salta cada 5 segundos
