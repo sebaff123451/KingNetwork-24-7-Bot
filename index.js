@@ -1,9 +1,9 @@
 const mineflayer = require('mineflayer');
 
 const bot = mineflayer.createBot({
-  host: 'KingNetworktk.aternos.me',
-  port: 23990,
-  username: 'AFKBOT',
+  host: 'survival-ZzzXD.aternos.me',
+  port: 62571,
+  username: 'AFKBOT247',
   auth: 'offline'
 });
 
